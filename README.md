@@ -1,6 +1,6 @@
 # Hey, I'm Akash Wani 👋
 
-### Java Full Stack Developer | Cloud & DevOps Enthusiast
+### Aspiring Java Full Stack Developer | Cloud & DevOps Enthusiast
 
 🎓 MCA Student | Learning by Building
 
