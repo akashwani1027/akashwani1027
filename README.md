@@ -28,10 +28,10 @@ HTML · CSS · JavaScript · React
 Java · Spring Boot · REST APIs
 
 **Database:**  
-MySQL · PostgreSQL
+MySQL 
 
 **Tools & Technologies:**  
-Git · GitHub · Linux · Docker · GitHub Actions · AWS
+Git · GitHub · Linux · Docker 
 
 **Currently Exploring:** Kubernetes and System Design.
 
@@ -51,7 +51,7 @@ Here are some projects I'm working on or planning to build:
 - Solving DSA problems with Java.
 - Getting better at Spring Boot and backend development.
 - Understanding how APIs and databases work together.
-- Learning Docker, Cloud, and CI/CD.
+- Learning Docker,cloud and CI/CD.
 - Exploring how real-world software systems are designed.
 
 ### 🎯 What's the Goal?
